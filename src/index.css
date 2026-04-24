@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho:wght@700;800&display=swap');
+
+@theme {
+  --color-ryogoku-red: #A41A13;
+  --color-ryogoku-black: #1E1E1E;
+  --color-ryogoku-gold: #D4AF37;
+  --color-ryogoku-indigo: #1C2841;
+}
+
+@layer base {
+  body {
+    @apply bg-ryogoku-black text-gray-100 font-sans antialiased overflow-hidden;
+    /* Animated dark wa-modern background */
+    background: radial-gradient(circle at 50% 50%, #1c2841 0%, #1e1e1e 100%);
+  }
+}
+
+.font-shippori {
+  font-family: 'Shippori Mincho', serif;
+}
+
+@keyframes spin-roulette {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-100%); }
+}
+
+.roulette-container {
+  mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+}
